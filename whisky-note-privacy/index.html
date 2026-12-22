@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Whisky Note - 개인정보처리방침</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1a1a1a;
+    --muted: #6b7280;
+    --card: #f7f7f8;
+    --border: #e5e7eb;
+    --accent: #1a56db;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #111214;
+      --fg: #ececee;
+      --muted: #9ca3af;
+      --card: #1b1d21;
+      --border: #2a2d33;
+      --accent: #7aa2f7;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 4rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo",
+                 "Noto Sans KR", Roboto, sans-serif;
+    line-height: 1.7;
+  }
+  main { max-width: 680px; margin: 0 auto; }
+  h1 { font-size: 1.6rem; margin: 0 0 .25rem; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0 0 2.5rem; font-size: .95rem; }
+  h2 { font-size: 1.05rem; margin: 2.5rem 0 .6rem; letter-spacing: -.01em; }
+  p { margin: 0 0 1rem; }
+  ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+  li { margin-bottom: .35rem; }
+  a { color: var(--accent); }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 1rem; font-size: .95rem; }
+  th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: .85rem; }
+  .note {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem 1.25rem;
+    margin: 0 0 1rem;
+  }
+  hr { border: 0; border-top: 1px solid var(--border); margin: 3.5rem 0 2.5rem; }
+  .lang-en { color: var(--fg); }
+  footer { color: var(--muted); font-size: .85rem; margin-top: 3rem; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Whisky Note - 개인정보처리방침</h1>
+  <p class="sub">최종 수정: 2026-12-22, Android 패키지 <code>com.whochoolab.whiskynote</code></p>
+
+  <div class="note">
+    <p style="margin:0">이 앱에는 <strong>자체 계정도 자체 서버도 없습니다.</strong> 기록과 사진은 기기와 <strong>이용자 본인의 Google Drive</strong>에만 저장됩니다. 개발자는 이용자의 기록, 사진, Google 계정 정보를 받지도 보관하지도 않습니다.</p>
+  </div>
+
+  <h2>앱이 저장하는 것과 저장 위치</h2>
+  <p>이용자가 직접 입력한 위스키 정보(이름, 증류소, 지역, 도수, 가격 등), 시음 기록, 평점, 한줄평, 그리고 이용자가 고른 사진이 저장됩니다. 저장 위치는 두 곳뿐입니다.</p>
+  <ul>
+    <li><strong>기기 내부의 앱 전용 저장 공간.</strong> 오프라인에서도 볼 수 있도록 두는 사본입니다. 앱을 삭제하면 함께 지워집니다.</li>
+    <li><strong>이용자 본인의 Google Drive.</strong> 이용자가 Google Drive 연결을 선택한 경우에만, 내 드라이브의 <code>Whisky Note</code> 폴더에 기록 파일과 사진을 올립니다.</li>
+  </ul>
+  <p>이 데이터는 개발자나 제3자의 서버로 전송되지 않습니다. 개발자는 이 값을 볼 수 없습니다.</p>
+
+  <h2>Google Drive 연결</h2>
+  <p>여러 기기에서 같은 기록을 쓰고 백업해 두기 위해 Google Drive 연결을 제공합니다. 연결은 선택 사항이며, 연결하지 않아도 기기 안에서 앱을 쓸 수 있습니다.</p>
+  <ul>
+    <li>요청하는 권한은 <strong>"이 앱에서 사용하는 특정 Google Drive 파일만 보기, 수정, 생성, 삭제"</strong>(<code>drive.file</code>) 하나입니다. 앱은 자신이 만든 파일만 읽고 쓸 수 있으며, 이용자의 다른 Drive 파일은 볼 수 없습니다.</li>
+    <li>이름, 이메일 주소, 프로필 사진 같은 Google 계정 정보는 요청하지 않습니다.</li>
+    <li>Google이 발급한 접근 토큰은 기기의 메모리에만 두고 Drive와 통신하는 데만 씁니다. 저장하거나 다른 곳으로 보내지 않습니다.</li>
+    <li>앱은 Drive에서 읽은 데이터를 화면에 보여 주고 기기 사본과 맞추는 데만 씁니다. 광고, 분석, 제3자 제공에 쓰지 않습니다.</li>
+  </ul>
+  <p>Google API에서 받은 정보의 사용과 다른 앱으로의 전송은 제한적 사용 요건을 포함해 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>을 준수합니다.</p>
+  <p>연결을 끊으려면 <a href="https://myaccount.google.com/connections">Google 계정 &gt; 서드 파티 앱 및 서비스</a>에서 Whisky Note의 액세스 권한을 삭제하세요.</p>
+
+  <h2>사진</h2>
+  <p>앱은 이용자가 시스템 사진 선택 화면에서 직접 고른 사진만 다룹니다. 사진 라이브러리 전체에 접근하지 않습니다. 고른 사진은 기기 안에서 크기를 줄인 사본으로 변환되며, 이 과정에서 촬영 위치 등 원본의 메타데이터는 사본에 포함되지 않습니다. 원본 사진은 건드리지 않습니다.</p>
+
+  <h2>공유</h2>
+  <p>이용자가 공유 버튼을 누른 경우에만 랭킹이나 위스키 카드 이미지를 만들어 Android 공유 화면에 넘깁니다. 누구에게 무엇을 보낼지는 이용자가 정하며, 앱이 대신 전송하지 않습니다.</p>
+
+  <h2>광고</h2>
+  <p>이 앱은 <strong>Google AdMob</strong>을 통해 화면 하단에 배너 광고를 표시합니다. 전면 광고는 없습니다. 광고 게재를 위해 Google이 다음을 수집하고 처리할 수 있습니다.</p>
+  <ul>
+    <li>기기의 광고 ID</li>
+    <li>IP 주소, 기기 모델, 운영체제 버전, 그리고 이로부터 추정되는 대략적 위치(국가 또는 지역 수준)</li>
+    <li>노출수, 클릭 등 광고 상호작용 기록</li>
+  </ul>
+  <p>이용자가 입력한 기록과 사진, Google Drive의 데이터는 광고에 쓰이지 않으며 광고 시스템으로 전달되지 않습니다. 개발자는 광고 ID나 개인을 식별할 수 있는 데이터를 받지 않습니다. Google은 광고를 통해 수집하는 데이터에 대해 독립적인 데이터 관리자로서 행위합니다.</p>
+  <p>유럽 경제 지역(EEA), 영국, 스위스의 이용자에게는 Google의 동의 화면이 먼저 표시되며, 앱 안의 <strong>광고 개인 설정</strong> 버튼으로 언제든 선택을 바꿀 수 있습니다.</p>
+  <p>Google의 데이터 처리 방식은 <a href="https://policies.google.com/privacy">Google 개인정보처리방침</a>과 <a href="https://policies.google.com/technologies/partner-sites">Google 서비스를 사용하는 사이트나 앱에서 수집한 정보를 Google이 사용하는 방법</a>에 설명되어 있습니다.</p>
+  <p>광고 ID는 Android 기기의 <strong>설정 &gt; Google &gt; 광고</strong>에서 언제든지 재설정하거나 삭제할 수 있습니다. 같은 화면에서 맞춤 광고를 거부할 수도 있습니다.</p>
+
+  <h2>앱이 요청하는 권한</h2>
+  <table>
+    <tr><th>권한</th><th>이유</th></tr>
+    <tr><td>인터넷 접근</td><td>이용자의 Google Drive와 기록을 맞추고 배너 광고를 불러오기 위해 필요합니다. 기록 입력과 열람은 오프라인에서도 됩니다</td></tr>
+  </table>
+  <p>앱은 그 밖의 어떤 런타임 권한도 요청하지 않습니다. 카메라, 마이크, 위치 서비스, 연락처를 쓰지 않으며, 사진은 시스템 사진 선택 화면으로만 받습니다.</p>
+
+  <h2>아동</h2>
+  <p>이 앱은 주류를 다루며 성인을 대상으로 합니다. 아동을 대상으로 하지 않으며, 개발자는 아동의 데이터를 고의로 수집하지 않습니다.</p>
+
+  <h2>데이터 보관과 삭제</h2>
+  <p>개발자가 보관하는 이용자 데이터가 없으므로 개발자에게 삭제를 요청할 대상도 없습니다. 데이터는 이용자가 직접 지울 수 있습니다.</p>
+  <ul>
+    <li>기기의 사본: 앱 삭제, 또는 <strong>설정 &gt; 애플리케이션 &gt; Whisky Note &gt; 저장공간 &gt; 데이터 삭제</strong></li>
+    <li>Google Drive의 사본: 내 드라이브에서 <code>Whisky Note</code> 폴더 삭제</li>
+  </ul>
+  <p>Google이 광고를 통해 수집한 데이터에 대해서는 위에 링크한 Google 정책을 참고하세요.</p>
+
+  <h2>결제 없음</h2>
+  <p>이 앱에는 인앱 결제나 구독이 없습니다.</p>
+
+  <h2>방침 변경</h2>
+  <p>이 방침이 바뀌면 같은 주소에 수정일을 갱신해 게시합니다.</p>
+
+  <h2>문의</h2>
+  <p>이 방침에 대한 문의는 Google Play 스토어 등록정보에 표시된 개발자 지원 이메일로 연락해 주세요.</p>
+
+  <hr>
+
+  <div class="lang-en">
+    <h1>Whisky Note - Privacy Policy</h1>
+    <p class="sub">Last updated: 2026-12-22, Android package <code>com.whochoolab.whiskynote</code></p>
+
+    <div class="note">
+      <p style="margin:0">This app has <strong>no account system and no server of its own.</strong> Your notes and photos are stored only on your device and in <strong>your own Google Drive</strong>. The developer never receives or stores your notes, your photos or your Google account information.</p>
+    </div>
+
+    <h2>What the app stores, and where</h2>
+    <p>The app stores what you enter yourself: whisky details (name, distillery, region, ABV, price and so on), tasting notes, ratings, one-line reviews, and the photos you pick. It is stored in two places only.</p>
+    <ul>
+      <li><strong>The app's private storage on your device.</strong> A copy kept so the app works offline. Uninstalling the app deletes it.</li>
+      <li><strong>Your own Google Drive.</strong> Only if you choose to connect Google Drive, the app uploads a data file and your photos to a <code>Whisky Note</code> folder in My Drive.</li>
+    </ul>
+    <p>This data is not sent to any server run by the developer or by a third party. The developer cannot see it.</p>
+
+    <h2>Google Drive connection</h2>
+    <p>The app offers a Google Drive connection so you can use the same notes on several devices and keep a backup. It is optional: the app works on a single device without it.</p>
+    <ul>
+      <li>The only permission requested is <strong>"See, edit, create and delete only the specific Google Drive files you use with this app"</strong> (<code>drive.file</code>). The app can read and write only the files it created. It cannot see your other Drive files.</li>
+      <li>The app does not request Google account information such as your name, email address or profile picture.</li>
+      <li>The access token issued by Google is kept only in the device's memory and used only to talk to Drive. It is not stored or sent anywhere else.</li>
+      <li>Data read from Drive is used only to show it in the app and to keep the device copy in step. It is not used for advertising or analytics and is not shared with third parties.</li>
+    </ul>
+    <p>The app's use and transfer to any other app of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+    <p>To disconnect, remove Whisky Note's access under <a href="https://myaccount.google.com/connections">Google Account &gt; Third-party apps &amp; services</a>.</p>
+
+    <h2>Photos</h2>
+    <p>The app handles only the photos you pick yourself in the system photo picker. It does not access your whole photo library. A picked photo is converted on the device into a smaller copy, and metadata of the original such as the location where it was taken is not included in that copy. The original photo is left untouched.</p>
+
+    <h2>Sharing</h2>
+    <p>Only when you tap a share button does the app create an image of your ranking or of a whisky card and hand it to the Android share sheet. You decide what is sent and to whom. The app sends nothing on your behalf.</p>
+
+    <h2>Advertising</h2>
+    <p>The app shows a banner ad at the bottom of the screen through <strong>Google AdMob</strong>. There are no full-screen ads. To serve ads, Google may collect and process:</p>
+    <ul>
+      <li>your device's advertising ID</li>
+      <li>IP address, device model, operating system version, and coarse (country or region level) location derived from those</li>
+      <li>ad interactions such as impressions and clicks</li>
+    </ul>
+    <p>The notes and photos you enter, and the data in your Google Drive, are not used for advertising and are not passed to the ad system. The developer does not receive your advertising ID or any personally identifying data. Google acts as an independent data controller for the data it collects through ads.</p>
+    <p>Users in the European Economic Area (EEA), the UK and Switzerland first see Google's consent screen, and can change their choice at any time with the <strong>Ad privacy settings</strong> button in the app.</p>
+    <p>Google's handling of this data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use our services</a>.</p>
+    <p>You can reset or delete your advertising ID at any time in <strong>Settings &gt; Google &gt; Ads</strong> on your Android device. The same screen lets you opt out of ad personalisation.</p>
+
+    <h2>Permissions the app requests</h2>
+    <table>
+      <tr><th>Permission</th><th>Why</th></tr>
+      <tr><td>Internet access</td><td>Required to keep your notes in step with your Google Drive and to load the banner ad. Entering and viewing notes works offline</td></tr>
+    </table>
+    <p>The app asks for no other permission at runtime. It does not use the camera, the microphone, location services or contacts, and it receives photos only through the system photo picker.</p>
+
+    <h2>Children</h2>
+    <p>The app is about alcoholic drinks and is intended for adults. It is not directed at children, and the developer does not knowingly collect any data from children.</p>
+
+    <h2>Data retention and deletion</h2>
+    <p>The developer stores no data about you, so there is nothing to request deletion of from the developer. You can delete the data yourself.</p>
+    <ul>
+      <li>The copy on your device: uninstall the app, or clear its storage (<strong>Settings &gt; Apps &gt; Whisky Note &gt; Storage &gt; Clear data</strong>)</li>
+      <li>The copy in Google Drive: delete the <code>Whisky Note</code> folder in My Drive</li>
+    </ul>
+    <p>For data collected by Google through ads, see Google's policy linked above.</p>
+
+    <h2>No purchases</h2>
+    <p>The app has no in-app purchases and no subscriptions.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the updated version will be published at this same address with a new "Last updated" date.</p>
+
+    <h2>Contact</h2>
+    <p>For questions about this policy, please use the developer support email shown on the app's Google Play store listing.</p>
+  </div>
+
+  <footer>
+    <a href="/">&lt;- Whochoo Lab</a>
+  </footer>
+</main>
+</body>
+</html>
